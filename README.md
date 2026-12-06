@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/fca58518-e641-41bf-9c4e-0ca1c8c63056
+
 # ICQ Jimm 2007 (J2ME / MIDP 2.0)
 
 Классический ретро-мессенджер в стиле легендарного **Jimm / ICQ 2007** для кнопочных телефонов (**Nokia Series 40, Symbian S60, Sony Ericsson**) и Android-эмуляторов (**J2ME Loader**), работающий через собственный круглосуточный облачный сервер **24/7**.
